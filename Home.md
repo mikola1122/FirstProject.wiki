@@ -4,8 +4,8 @@ Welcome to the FirstProject wiki!
 Тут реалізована UI налаштувань клавіатури.
 На MainActivity розташовано динамічний фрагмент з лістом.
 Ліст містить декілька типів пунктів:
-*Два кастомізованих seekBar
-*CheckBox and TextView
-*TextView
-Також тут про писаний допоміжний клас для POST і GET запитів(використав Apache)
+Два кастомізованих seekBar,
+CheckBox and TextView,
+TextView.
+Також тут про писаний допоміжний клас для POST і GET запитів(використав Apache).
 
